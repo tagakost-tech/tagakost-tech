@@ -116,26 +116,26 @@ buttons = [
 # edge, button: how many dots it hangs below the upper edge of the window or of the button.
 [main.picture.envelope]
 alt = "A letter with a wind-up key walks off by itself."
-big = { right = 107, button = 2 }
-middle = { left = 95, edge = 7 }
+wide = { right = 107, button = 2 }
+medium = { left = 95, edge = 7 }
 phone = { left = 31, edge = 1 }
 
 [main.picture.robot]
 alt = "A robot leans over the edge of a window and hands down a draft to sign."
-big = { right = 86, edge = 66 }
-middle = { middle = 26, edge = 28, drawing = "robot-lean" }
+wide = { right = 86, edge = 66 }
+medium = { middle = 26, edge = 28, drawing = "robot-lean" }
 phone = { middle = 2, edge = 26 }
 
 [main.picture.shop]
 alt = "A web page wears a shop awning."
-big = { right = 38, button = 0 }
-middle = { right = 54, edge = 17 }
+wide = { right = 38, button = 0 }
+medium = { right = 54, edge = 17 }
 phone = { right = 34, edge = 4 }
 
 # rows: so many of its upper rows are enough on that screen.
 [ok.picture.stranger]
 alt = "A stranger in a black hat waves at you."
-rows = { middle = 81, phone = 70 }
+rows = { medium = 81, phone = 70 }
 
 [cancel.picture.stranger-empty]
 alt = "A stranger in a black hat holds out an empty hand."

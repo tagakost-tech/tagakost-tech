@@ -1,5 +1,5 @@
 <!--Made by press-ok-->
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="window/1-dark.svg"><img src="window/1-light.svg" width="100%" height="528" align="top" alt="Paid: 4,310 euros to Pym Paper, new bank account. Pym Paper: Hello, we are still waiting for your payment. Pym Paper: Which new account? We never changed our account. A window called Paid. You just paid a stranger. A stranger in a black hat waves at you. Approved by: you. Read by: only you know. You were not careless. The window was."></picture><br><a href="https://www.github.com/tagakost-tech/tagakost-tech/tree/window#readme"><picture><source media="(prefers-color-scheme: dark)" srcset="window/2a-dark.svg"><img src="window/2a-light.svg" width="68.75%" height="84" align="top" alt="Show me a better window"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="window/2b-dark.svg"><img src="window/2b-light.svg" width="31.25%" height="84" align="top" alt="Undo (greyed out)"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="window/3-dark.svg"><img src="window/3-light.svg" width="100%" height="60" align="top" alt="Paid. Made-up company, no real money."></picture></p>
+<p id="ok"><picture><source media="(prefers-color-scheme: dark)" srcset="window/1-dark.svg"><img src="window/1-light.svg" width="100%" height="528" align="top" alt="Paid: 4,310 euros to Pym Paper, new bank account. Pym Paper: Hello, we are still waiting for your payment. Pym Paper: Which new account? We never changed our account. A window called Paid. You just paid a stranger. A stranger in a black hat waves at you. Approved by: you. Read by: only you know. You were not careless. The window was."></picture><br><a href="https://github.com/tagakost-tech/tagakost-tech/blob/window/README.md#window"><picture><source media="(prefers-color-scheme: dark)" srcset="window/2a-dark.svg"><img src="window/2a-light.svg" width="68.75%" height="84" align="top" alt="Show me a better window"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="window/2b-dark.svg"><img src="window/2b-light.svg" width="31.25%" height="84" align="top" alt="Undo (greyed out)"></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset="window/3-dark.svg"><img src="window/3-light.svg" width="100%" height="60" align="top" alt="Paid. Made-up company, no real money."></picture></p>
 
 ## What just happened
 
@@ -17,7 +17,7 @@ So "be more careful" is not a plan.
 
 A phone call, to the number you already had and not the one on the invoice.
 
-And a window that tells you what is new before it asks for your yes. [Here is one.](https://www.github.com/tagakost-tech/tagakost-tech/tree/window#readme)
+And a window that tells you what is new before it asks for your yes. [Here is one.](https://github.com/tagakost-tech/tagakost-tech/blob/window/README.md#window)
 
 ## What I can see from here
 

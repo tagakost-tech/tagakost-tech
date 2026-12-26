@@ -1,0 +1,7 @@
+{
+ "needs-a-yes:pay": "def pay(payment, yes, key, book, bank):\n    it_is_easy_to_read(payment)\n    there_is_a_yes(yes)\n    it_is_for_this_payment(yes, payment, key)\n    the_invoice_is_still_open(payment, book)\n    bank(payment)",
+ "needs-a-yes:with-passed": "60",
+ "needs-a-yes:with-failed": "0",
+ "needs-a-yes:without-passed": "48",
+ "needs-a-yes:without-failed": "12"
+}

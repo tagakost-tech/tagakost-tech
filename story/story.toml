@@ -1,0 +1,152 @@
+# Every word in every window of the profile. The text under each window is in the .md file of the same name.
+# Settings that are not words, such as where a picture stands, are at the end.
+
+user = "tagakost-tech"
+
+# Words that stay on one line, wherever there is room for it. The last two words of a text usually do.
+together = [
+  "AI agents", "4,310 euros", "still waiting", "Read by: only you know.", "no real money", "count on luck.",
+  "It can't send it.", "Only you can.", "I'll call them.", "so the 4,310 euros", "are still yours.",
+  "\"Can you approve this for me?\"", "and you knew.", "The agent could", "paid it alone.",
+]
+
+[main]
+title = "Welcome"
+close = "cancel"
+pictures = ["envelope", "robot", "shop"]
+status = ["Ready", "Demo window"]
+below = "main.md"
+lines = [
+  { name = "Konstantinos Tangalakis" },
+  { big = "I build automations, AI agents and websites", then = "for small and mid-sized businesses." },
+  { text = "By pressing OK you agree to look around, to be kind about the colours, and to pay 4,310 euros to Pym Paper at its new bank account.", free = 116, gap = 11 },
+]
+buttons = [
+  { giant = "OK", to = "ok" },
+  { text = "Cancel", to = "cancel" },
+]
+
+[ok]
+title = "Paid"
+status = ["Paid", "Made-up company, no real money"]
+below = "ok.md"
+together = ["new bank account."]
+messages = [
+  { from = "Paid", text = "4,310 euros to Pym Paper, new bank account.", picture = "tick" },
+  { from = "Pym Paper", text = "Hello, we are still waiting for your payment.", picture = "waiting" },
+  { from = "Pym Paper", text = "Which new account? We never changed our account.", picture = "startled" },
+]
+lines = [
+  { alarm = "You just paid a stranger.", picture = "stranger", huge = true },
+  { text = "Approved by: you. Read by: only you know." },
+  { line = "You were not careless. The window was." },
+]
+buttons = [
+  { text = "Show me a better window", to = "window", first = true },
+  { text = "Undo" },
+]
+
+[cancel]
+title = "Nothing was paid"
+status = ["Ready", "Made-up company, no real money"]
+below = "cancel.md"
+lines = [
+  { big = "Nothing was paid.", field = "teal", picture = "stranger-empty" },
+  { text = "Did you see it? The window asked you to pay 4,310 euros to a new bank account. Cancel means no, and so does closing the window." },
+  { text = "Would you have seen it on a busy Friday afternoon? Here is a window that doesn't count on luck." },
+]
+buttons = [
+  { text = "Show me a better window", to = "window", first = true },
+]
+
+[window]
+title = "Payment"
+status = ["Waiting for your yes", "Nothing is paid until you choose"]
+below = "window.md"
+lines = [
+  { alarm = "The bank account is new." },
+  { line = "You have never paid them this much." },
+  { text = "The agent drafted this payment. It can't send it. Only you can.", gap = 9 },
+  { table = [
+    ["To", "Pym Paper"],
+    ["Amount", "4,310.00 euros"],
+    ["Account until now", "ends in 2017"],
+    ["Account on this invoice", "ends in 8804"],
+  ], marked = 4, picture = "robot-form" },
+]
+buttons = [
+  { text = "Hold it. I'll call them.", to = "hold", first = true },
+  { text = "Pay the new account", to = "pay" },
+]
+
+[hold]
+title = "Held"
+status = ["Held", "Nothing was paid"]
+below = "hold.md"
+lines = [
+  { big = "You caught it.", field = "teal", picture = "pym-phone" },
+  { text = "You called Pym Paper. They never changed their account, so the 4,310 euros are still yours." },
+  { line = "The agent drafts. A person decides. I build the window in between." },
+  { text = "Now try it on a colleague: \"Can you approve this for me?\"" },
+]
+buttons = [
+  { text = "Back to the start", to = "main", first = true },
+]
+
+[pay]
+title = "Paid"
+status = ["Paid", "Made-up company, no real money"]
+below = "pay.md"
+lines = [
+  { alarm = "You paid, and you knew.", field = "grey", picture = "robot-signed" },
+  { text = "The window told you about the new account before you chose. The agent could not have paid it alone." },
+  { line = "The agent drafts. A person decides. I build the window in between." },
+]
+buttons = [
+  { text = "Go back one step", to = "window", first = true },
+  { text = "Back to the start", to = "main" },
+]
+
+
+# ------------------------------------------------------------------------------------------------
+# Settings. Whoever only changes words can stop reading here.
+
+# What each picture shows, for people who hear the page instead of seeing it, and where it stands.
+# left, middle, right: how many dots the middle of the picture is away from there.
+# edge, button: how many dots it hangs below the upper edge of the window or of the button.
+[main.picture.envelope]
+alt = "A letter with a wind-up key walks off by itself."
+big = { right = 107, button = 2 }
+middle = { left = 95, edge = 7 }
+phone = { left = 31, edge = 1 }
+
+[main.picture.robot]
+alt = "A robot leans over the edge of a window and hands down a draft to sign."
+big = { right = 86, edge = 66 }
+middle = { middle = 26, edge = 28, drawing = "robot-lean" }
+phone = { middle = 2, edge = 26 }
+
+[main.picture.shop]
+alt = "A web page wears a shop awning."
+big = { right = 38, button = 0 }
+middle = { right = 54, edge = 17 }
+phone = { right = 34, edge = 4 }
+
+# rows: so many of its upper rows are enough on that screen.
+[ok.picture.stranger]
+alt = "A stranger in a black hat waves at you."
+rows = { middle = 81, phone = 70 }
+
+[cancel.picture.stranger-empty]
+alt = "A stranger in a black hat holds out an empty hand."
+rows = { phone = 80 }
+
+[window.picture.robot-form]
+alt = "The robot holds up the form it filled in."
+
+[hold.picture.pym-phone]
+alt = "Pym Paper is on the telephone and wipes its brow."
+
+[pay.picture.robot-signed]
+alt = "The robot holds up its draft. Now it is signed."
+rows = { phone = 88 }
